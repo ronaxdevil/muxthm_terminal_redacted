@@ -42,8 +42,8 @@ This theme includes three distinct color profiles for specific lighting conditio
 This theme is optimized for a wide range of MuOS supported devices and aspect ratios:
 
 * **640x480** (4:3 - e.g., RG35XX, RG35XX+, RG35XX H, RG40XX)
-* **720x480** (3:2 - e.g., RG34XX SP external, older handhelds)
-* **720x556** * **720x720** (1:1 - e.g., RG Cube)
+* **720x480** (3:2 - e.g., RG34XX SP, RG34XX)
+* **720x556** * **720x720** (1:1 - e.g., RG CubeXX)
 * **1024x768** (4:3 trimui brick)
 * **1280x720** (16:9 - e.g., trimui smart pro)
 
