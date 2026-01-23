@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=100&section=header&text=TERMINAL%20-%20REDACTED&fontSize=50&fontColor=ffb000&fontAlign=50&desc=Retro%20Industrial%20Theme%20for%20MuOS&descSize=20&descAlign=50" alt="Terminal Redacted Header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=100&section=header&text=TERMINAL%20-%20REDACTED&fontSize=50&fontColor=ffb000&fontAlign=50" alt="Terminal Redacted Header" width="100%"/>
   
   <br/><br/>
   <img src="asset/Redacted-0.png" width="32%" alt="Amber Mode"/>
