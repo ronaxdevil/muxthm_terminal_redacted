@@ -50,7 +50,7 @@ This theme is optimized for a wide range of MuOS supported devices and aspect ra
 ## 📥 Installation
 
 **[Download Terminal - Redacted v1.0](https://github.com/ronaxdevil/muxthm_terminal_redacted/releases/download/1.0/Terminal.-.Redacted.muxthm)**
-1.  Download the '.muxthm` file.
+1.  Download the `.muxthm` file.
 2.  Connect your device or insert your SD card into your computer.
 3.  Navigate to `MUOS/theme/`, placed the muxthm file.
 4. On your device, go to **Configuration > Theme Picker** and select **Terminal - Redacted**.
@@ -58,7 +58,7 @@ This theme is optimized for a wide range of MuOS supported devices and aspect ra
 
 ## 🤝 Credits
 * Theme created by Ronax
-* Thanks to the @Saitama for support and testing.
+* Special thanks to [@saitamasahil](https://github.com/saitamasahil) for support and testing.
 
 ## ☕ Support
 If you enjoy this theme and want to support future updates, consider buying me a coffee!
